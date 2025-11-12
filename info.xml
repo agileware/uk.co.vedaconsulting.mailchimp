@@ -17,7 +17,7 @@
   <comments>Developed by Veda Consulting LTD and Artful Robot.</comments>
   <civix>
     <namespace>CRM/Mailchimp</namespace>
-    <format>25.10.1</format>
+    <format>25.10.2</format>
   </civix>
   <urls>
     <url desc="Documentation">https://github.com/veda-consulting/uk.co.vedaconsulting.mailchimp/blob/master/README.md</url>
